@@ -41,7 +41,7 @@ DEFAULT_MARKET = "S&P 500 (US)"
 DEFAULT_PERIOD = "2y"
 
 # Rough validation — tickers are 1–5 uppercase letters, optionally .NS/.BO suffix
-TICKER_PATTERN = re.compile(r"^[A-Z]{1,6}(\.[A-Z]{1,2})?$")
+TICKER_PATTERN = re.compile(r"^[A-Z0-9]{1,20}(\.[A-Z]{1,2})?$")
 
 
 # ─────────────────────────────────────────────
